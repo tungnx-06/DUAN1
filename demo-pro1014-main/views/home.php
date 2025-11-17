@@ -45,6 +45,7 @@ $suggestedTours = [
         <li class="nav-item"><a class="nav-link active" href="#">Trang chủ</a></li>
         <li class="nav-item"><a class="nav-link" href="#">Tour</a></li>
         <li class="nav-item"><a class="nav-link" href="#">Liên hệ</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Quản lý nhân viên</a></li>
       </ul>
     </div>
   </div>
@@ -54,7 +55,6 @@ $suggestedTours = [
 <section class="hero container position-relative">
   <h1 class="mb-3">Khám phá Việt Nam</h1>
   <a href="index.php?act=tour-create" class="btn btn-success btn-add-tour">+ Thêm Tour</a>
-
   <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
     <div class="carousel-inner rounded">
       <div class="carousel-item active">

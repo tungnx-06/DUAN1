@@ -21,6 +21,7 @@
       <h4 class="text-center text-light mb-4">ADMIN</h4>
       <a href="index.php"><i class="bi bi-house"></i> Trang chủ</a>
       <a href="index.php?act=tour"><i class="bi bi-card-list"></i> Quản lý Tour</a>
+      <a href="index.php?act=tour"><i class="bi bi-card-list"></i> Quản lý Nhân Viên</a>
       <a href="#"><i class="bi bi-box-arrow-right"></i> Đăng xuất</a>
   </div>
   <div class="col-10 content">
